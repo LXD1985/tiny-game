@@ -1,0 +1,8 @@
+{
+  "steps": [
+    { "buttons": ["left_mouse_button"], "frames": 2, "mouse_x": 40, "mouse_y": 40 },
+    { "buttons": ["right_mouse_button"], "frames": 2, "mouse_x": 80, "mouse_y": 40 },
+    { "buttons": [], "frames": 6 },
+    { "buttons": ["left_mouse_button"], "frames": 2, "mouse_x": 120, "mouse_y": 120 }
+  ]
+}

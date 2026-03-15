@@ -1,0 +1,1 @@
+{"game":"snake","coordinateSystem":"origin=(0,0) left-top; +x right; +y down","mode":"running","difficulty":"normal","score":1,"snake":[{"x":12,"y":8},{"x":12,"y":9},{"x":12,"y":10},{"x":12,"y":11}],"food":{"x":7,"y":9},"direction":{"x":0,"y":-1}}
